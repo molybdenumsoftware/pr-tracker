@@ -8,20 +8,20 @@ members = ["crates/*"]
 resolver = "2"
 
 [workspace.dependencies]
-anyhow = {features = ["backtrace"], version = "*"}
-camino = {features = ["serde1"], version = "*"}
-confique = {default-features = false, version = "*"}
-derive_more = {features = ["deref", "from"], version = "*"}
+anyhow = { features = ["backtrace"], version = "*" }
+camino = { features = ["serde1"], version = "*" }
+confique = { default-features = false, version = "*" }
+db-context.path = "crates/db-context"
+derive_more = { features = ["deref", "from"], version = "*" }
+fragile-child.path = "crates/fragile-child"
 getset = "*"
-gix = {features = ["revision"], version = "*"}
+gix = { features = ["revision"], version = "*" }
+pr-tracker-store.path = "crates/store"
 serde = "*"
 serde_with = "*"
 tempfile = "*"
 thiserror = "*"
-tracing-subscriber = {features = ["env-filter"], version = "*"}
-db-context.path = "crates/db-context"
-fragile-child.path = "crates/fragile-child"
-pr-tracker-store.path = "crates/store"
+tracing-subscriber = { features = ["env-filter"], version = "*" }
 util.path = "crates/util"
 
 [workspace.package]

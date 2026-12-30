@@ -1,14 +1,14 @@
 [dependencies]
-clap = {features = ["derive"], version = "*"}
-sqlx = {features = ["postgres", "runtime-tokio"], version = "*"}
-tokio = {features = ["macros", "process", "rt", "rt-multi-thread"], version = "*"}
+clap = { features = ["derive"], version = "*" }
 db-context.workspace = true
+sqlx = { features = ["postgres", "runtime-tokio"], version = "*" }
+tokio = { features = ["macros", "process", "rt", "rt-multi-thread"], version = "*" }
 
 [package]
-name = "util"
-publish = false
 authors.workspace = true
 edition.workspace = true
 license.workspace = true
+name = "util"
+publish = false
 repository.workspace = true
 version.workspace = true

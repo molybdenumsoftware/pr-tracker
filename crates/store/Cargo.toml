@@ -1,14 +1,14 @@
 [dependencies]
-derive_more = {features = ["display"], workspace = true}
-sqlx = {features = ["postgres", "runtime-tokio"], version = "*"}
+derive_more = { features = ["display"], workspace = true }
 getset.workspace = true
+sqlx = { features = ["postgres", "runtime-tokio"], version = "*" }
 thiserror.workspace = true
 
 [package]
-name = "pr-tracker-store"
-publish = false
 authors.workspace = true
 edition.workspace = true
 license.workspace = true
+name = "pr-tracker-store"
+publish = false
 repository.workspace = true
 version.workspace = true

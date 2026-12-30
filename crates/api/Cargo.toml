@@ -1,15 +1,15 @@
 [dependencies]
-camino = "*"
-poem = {features = ["requestid", "test"], version = "*"}
-poem-openapi = {features = ["swagger-ui"], version = "*"}
-sqlx = {default-features = false, features = ["macros", "migrate"], version = "*"}
-tokio = "*"
 anyhow.workspace = true
+camino = "*"
 confique.workspace = true
+poem = { features = ["requestid", "test"], version = "*" }
+poem-openapi = { features = ["swagger-ui"], version = "*" }
 pr-tracker-store.workspace = true
 serde.workspace = true
 serde_with.workspace = true
+sqlx = { default-features = false, features = ["macros", "migrate"], version = "*" }
 thiserror.workspace = true
+tokio = "*"
 tracing-subscriber.workspace = true
 util.workspace = true
 
@@ -20,11 +20,11 @@ getset.workspace = true
 tempfile.workspace = true
 
 [package]
-name = "pr-tracker-api"
-publish = false
 authors.workspace = true
 edition.workspace = true
 license.workspace = true
+name = "pr-tracker-api"
+publish = false
 repository.workspace = true
 version.workspace = true
 

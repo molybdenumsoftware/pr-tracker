@@ -256,9 +256,7 @@ impl GithubClient for &mut TestContext {
     ) -> impl Future<Output = anyhow::Result<(Vec<Pr>, Option<GithubPrQueryCursor>)>> {
         self.queried_cursors.push(cursor.clone());
 
-        let cursor_mtime: u32 = cursor
-            .map(|cursor| cursor.as_str().parse().unwrap())
-            .unwrap_or_default();
+        let cursor_mtime: u32 = cursor.map_or_default(|cursor| cursor.as_str().parse().unwrap());
 
         let mut pull_requests_since = self
             .pull_requests
